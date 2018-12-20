@@ -1,6 +1,6 @@
 # 20 december 2018:
 ##       Vad som gjorts:
-          Jag har gjort en setup för att kunna använda scss och lättare formattera min kod. Jag har även påbörjat skapandet                                   av min grid.
+          Jag har gjort en setup för att kunna använda scss och lättare formattera min kod. Jag har även påbörjat skapandet av min grid.
 ##       Vad som gick bra:
           Scss-setup gjordes korrekt och scss kan nu användas. 
 
