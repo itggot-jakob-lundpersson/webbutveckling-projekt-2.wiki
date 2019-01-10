@@ -1,3 +1,12 @@
+# 10 januari 2019:
+##       Vad som gjorts:
+          Skapat och stylat header, klargjort grid för första sidan.
+##       Vad som gick bra:
+          Det jag skapat ser ut som jag hade tänkt mig att det skulle.
+
+##       Vad som gick mindre bra:
+          Det tog längre tid än tänkt, delvis på grund av trubbel med stasis och scss. Inspektorn slutade till exempel att funka vid flera tillfällen.
+
 # 20 december 2018:
 ##       Vad som gjorts:
           Jag har gjort en setup för att kunna använda scss och lättare formattera min kod. Jag har även påbörjat skapandet av min grid.
