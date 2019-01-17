@@ -1,3 +1,12 @@
+# 17 januari 2019:
+##       Vad som gjorts:
+          Skapat meny och navigation med hjälp av javascript och material icons.
+##       Vad som gick bra:
+          Jag har skapat en fungerande navigation som jag tänkt att den ska vara.
+
+##       Vad som gick mindre bra:
+          Javascript strulade lite när den skulle länkas pga hur scss och stasis fungerar.
+
 # 10 januari 2019:
 ##       Vad som gjorts:
           Skapat och stylat header, klargjort grid för första sidan.
