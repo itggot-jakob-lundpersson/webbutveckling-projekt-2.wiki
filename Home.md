@@ -1,4 +1,14 @@
-# 17 januari 2019:
+# 27 januari 2019:
+##       Vad som gjorts:
+          All content har skapats och lagts in i main för två olika sidor. Alltså har jag skrivit in text och lagt in bilder i tidigare designat grid med hjälp av flex samt andra regler. Detta gjordes först för mobil (mindre skärmar) och sedan anpassades detta även till desktop (större skrämar) med hjälp av verktyget media-queries. Media-queries har även använts för att anpassa headern och navigationen till desktop då de tidigare bara var anpassade till mobil. Dessutom har verktyg som hover och transition använts för att göra sidan mer responsiv och olika fonts och text-dekorationer har använts för att göra sidan mer konsekvent. Detta gäller speciellt för länkar mellan de olika sidorna. Jag har även redigerat/"cropat" bilder för att de ska ha rätt storlekt för sidan.
+
+##       Vad som gick bra:
+          All content skapades och skrevs, och hela sidan anpassades till flera olika enheter.
+           
+##       Vad som gick mindre bra:
+          Arbetet tog mycket längre tid än förväntat och jag har inte hunnit göra klart alla sidor som jag först planerat i min skiss. Jag hann inte heller lägga in alla features som jag först hade tänkt. 
+
+# 24 januari 2019:
 ##       Vad som gjorts:
           Jag har försökt styla navigationen. Sedan har jag fixat det som gick sönder, vilket gjorts genom att göra om all Javascript och ta bort flera klasser i html och sedan skapa nya klasser som sedan kräver ny CSS kod.
 ##       Vad som gick bra:
